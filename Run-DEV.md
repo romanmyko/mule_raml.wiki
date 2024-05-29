@@ -1,12 +1,12 @@
-1. Create file name : 
+1. Create the following file names: 
 ```
 prod-properties.yaml
 dev-properties.yaml
 test-properties.yaml
 ```
-2. In Run buthon 
--run configurations
-  -mule applications add arguments
+2. In the Run buthon 
+-Go to Run Configurations
+  - Under mule applications , add arguments
 
 ```
 -M-Denv=dev
